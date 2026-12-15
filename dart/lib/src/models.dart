@@ -79,6 +79,8 @@ class CurrencysymbolsDataCountriesfoundItem {
   String? currencyIsoCode;
   String? currencyNumber;
   String? currencyMnrUnts;
+  bool? withdrawn;
+  dynamic withdrawnDate;
   String? currencySymbol;
   num? exchangeRate;
   num? usdValue;
@@ -90,6 +92,8 @@ class CurrencysymbolsDataCountriesfoundItem {
     this.currencyIsoCode,
     this.currencyNumber,
     this.currencyMnrUnts,
+    this.withdrawn,
+    this.withdrawnDate,
     this.currencySymbol,
     this.exchangeRate,
     this.usdValue,
@@ -102,6 +106,8 @@ class CurrencysymbolsDataCountriesfoundItem {
       currencyIsoCode: json['currency_iso_code'],
       currencyNumber: json['currency_number'],
       currencyMnrUnts: json['currency_mnr_unts'],
+      withdrawn: json['withdrawn'],
+      withdrawnDate: json['withdrawnDate'],
       currencySymbol: json['currency_symbol'],
       exchangeRate: json['exchangeRate'],
       usdValue: json['usdValue'],
