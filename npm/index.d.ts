@@ -36,6 +36,8 @@ declare module '@apiverve/currencysymbols' {
       currencyISOCode: Currency | null;
       currencyNumber:  null | string;
       currencyMnrUnts: null | string;
+      withdrawn:       boolean | null;
+      withdrawnDate:   null;
       currencySymbol:  CurrencySymbol | null;
       exchangeRate:    number | null;
       usdValue:        number | null;
