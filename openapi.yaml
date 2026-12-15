@@ -59,6 +59,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -68,6 +70,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -77,6 +81,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -86,6 +92,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -95,6 +103,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -104,6 +114,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -113,6 +125,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -122,6 +136,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -131,6 +147,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -140,6 +158,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -149,6 +169,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -158,6 +180,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -167,6 +191,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -176,6 +202,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -185,6 +213,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -194,6 +224,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -203,6 +235,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -212,6 +246,8 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
@@ -221,11 +257,13 @@ paths:
                       currency_iso_code: USD
                       currency_number: '840'
                       currency_mnr_unts: '2'
+                      withdrawn: false
+                      withdrawnDate: null
                       currency_symbol: $
                       exchangeRate: 1
                       usdValue: 1
                       change1d: 0
-                  ratesUpdated: '2026-10-27T17:41:09.810Z'
+                  ratesUpdated: '2026-12-09T20:50:02.253Z'
                   currency: USD
         '401':
           description: Your request was not authorized, or your API Key was invalid
