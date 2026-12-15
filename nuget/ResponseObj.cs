@@ -59,6 +59,12 @@ namespace APIVerve.API.CurrencySymbols
         [JsonProperty("currency_mnr_unts")]
         public long? CurrencyMnrUnts { get; set; }
 
+        [JsonProperty("withdrawn")]
+        public bool? Withdrawn { get; set; }
+
+        [JsonProperty("withdrawnDate")]
+        public object WithdrawnDate { get; set; }
+
         [JsonProperty("currency_symbol")]
         public CurrencySymbol? CurrencySymbol { get; set; }
 
